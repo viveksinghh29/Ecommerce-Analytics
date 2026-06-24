@@ -269,9 +269,6 @@ Ecommerce-Analysis/
 
 **Vivek Kumar Singh**
 
-* GitHub: https://github.com/yourusername
-* LinkedIn: https://linkedin.com/in/yourprofile
-
 ---
 
 ⭐ **If you found this project useful, consider giving it a star!**
