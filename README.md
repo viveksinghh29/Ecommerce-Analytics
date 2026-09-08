@@ -3,13 +3,13 @@
 ### Python | Pandas | NumPy | Matplotlib | Seaborn | Scikit-Learn
 
 
-# 📊 Project Overview
+# Project Overview
 
 **Ecommerce Analysis** is an end-to-end data analytics project built using Python to analyze the Brazilian Olist E-commerce dataset. The project focuses on understanding customer purchasing behavior, sales trends, seller performance, product category performance, delivery efficiency, payment methods, and customer satisfaction. Through data cleaning, feature engineering, exploratory data analysis, visualization, and machine learning, the project transforms raw transactional data into meaningful business insights. It also includes revenue forecasting using Linear Regression, enabling data-driven decision-making and strategic business planning.
 
 ---
 
-# 🎯 Business Problem
+# Business Problem
 
 E-commerce platforms generate large volumes of transactional data every day, making it difficult to identify the key factors influencing revenue, customer satisfaction, and operational efficiency.
 
@@ -24,7 +24,7 @@ This project answers questions such as:
 
 ---
 
-# 🎯 Objectives
+# Objectives
 
 * Analyze customer purchasing behavior
 * Evaluate delivery performance
@@ -36,7 +36,7 @@ This project answers questions such as:
 
 ---
 
-# 🗄️ Dataset Description
+# Dataset Description
 
 **Dataset:** Brazilian E-commerce Public Dataset (Olist)
 
@@ -54,7 +54,7 @@ This project answers questions such as:
 
 ---
 
-# 🛠️ Tools & Technologies
+# Tools & Technologies
 
 ### Programming
 
@@ -78,7 +78,7 @@ This project answers questions such as:
 
 ---
 
-# ⚙️ Project Workflow
+# Project Workflow
 
 * Data Cleaning
 * Data Integration
@@ -93,7 +93,7 @@ This project answers questions such as:
 
 ---
 
-# 📈 Exploratory Data Analysis
+# Exploratory Data Analysis
 
 The project explores:
 
@@ -110,7 +110,7 @@ The project explores:
 
 ---
 
-# 👥 Customer Analytics
+# Customer Analytics
 
 ### Business Questions
 
@@ -120,7 +120,7 @@ The project explores:
 
 ---
 
-# 📦 Product Analytics
+# Product Analytics
 
 ### Business Questions
 
@@ -130,7 +130,7 @@ The project explores:
 
 ---
 
-# 🏪 Seller Analytics
+# Seller Analytics
 
 ### Business Questions
 
@@ -140,7 +140,7 @@ The project explores:
 
 ---
 
-# 🌍 Geographic Analysis
+# Geographic Analysis
 
 ### Business Questions
 
@@ -150,7 +150,7 @@ The project explores:
 
 ---
 
-# 💳 Payment Analysis
+# Payment Analysis
 
 ### Business Questions
 
@@ -160,7 +160,7 @@ The project explores:
 
 ---
 
-# 🚚 Delivery Performance Analysis
+# Delivery Performance Analysis
 
 ### Business Questions
 
@@ -170,7 +170,7 @@ The project explores:
 
 ---
 
-# 📈 Revenue Trend Analysis
+# Revenue Trend Analysis
 
 The project analyzes:
 
@@ -182,7 +182,7 @@ The project analyzes:
 
 ---
 
-# 🔮 Sales Forecasting
+# Sales Forecasting
 
 ### Machine Learning Model
 
@@ -203,7 +203,7 @@ The project analyzes:
 
 ---
 
-# 🧠 Key Insights
+# Key Insights
 
 * Delivery delays significantly reduce customer satisfaction.
 * A small number of sellers contribute a large share of total revenue.
@@ -214,7 +214,7 @@ The project analyzes:
 
 ---
 
-# 💼 Business Impact
+# Business Impact
 
 This project helps businesses:
 
@@ -227,7 +227,7 @@ This project helps businesses:
 
 ---
 
-# 🚧 Challenges Faced
+# Challenges Faced
 
 * Merging multiple datasets
 * Handling missing values
@@ -237,7 +237,7 @@ This project helps businesses:
 
 ---
 
-# 📚 Key Learnings
+# Key Learnings
 
 * Data Cleaning & Preprocessing
 * Exploratory Data Analysis (EDA)
@@ -250,7 +250,7 @@ This project helps businesses:
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```
 Ecommerce-Analysis/
@@ -265,7 +265,7 @@ Ecommerce-Analysis/
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Vivek Kumar Singh**
 
